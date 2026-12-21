@@ -368,8 +368,8 @@ packages:
   fast-deep-equal@3.1.3:
     resolution: {integrity: sha512-f3qQ9oQy9j2AhBe/H9VC91wLmKBCCU/gDOnKNAYG5hswO7BLKj09Hc5HYNz9cGI++xlpDCIgDaitVs03ATR84Q==}
 
-  fast-json-patch@2.2.1:
-    resolution: {integrity: sha512-4j5uBaTnsYAV5ebkidvxiLUYOwjQ+JSFljeqfTxCrH9bDmlCQaOJFS84oDJ2rAXZq2yskmk3ORfoP9DCwqFNig==}
+  fast-json-patch@2.2.2:
+    resolution: {integrity: sha512-hwJab2GVCtC0KVI3KjAD7wk6h90lMlZGbyBao2VPnWQd2WshZw2/WxPnwlIQTLcZo5iTNTmGFoMQttqoeN/eZQ==}
     engines: {node: '>= 0.4.0'}
 
   fast-uri@3.1.9:
@@ -458,8 +458,8 @@ packages:
     resolution: {integrity: sha512-UOtaksJ3SK3KLHba2i9I27fvuZNfBlImDP5wKsCOxCDMRDNxlipCe8rmnUAaDpqlQ93upnA0SzF2pjWhttozSA==}
     engines: {node: '>=16.20.0'}
 
-  tinyexec@1.5.1:
-    resolution: {integrity: sha512-ncVVchJeBcLMSNzA59tp8kx2Z6KYoQxMexzwWxBAA5NctPBN2iJxAlfRAgIGAnnTCevY3MPO0MA2aPE070LYfw==}
+  tinyexec@1.6.0:
+    resolution: {integrity: sha512-0NVlXz0MHQ2c6UkCEgasj3w0M8hMj3KBF1Gy35yH0yJtOowfcoRj3pei9jZYJz5a4Z4MMLL/S7/5d2Tg0fX4Cw==}
     engines: {node: '>=18'}
 
   tinypool@2.2.0:
@@ -536,7 +536,7 @@ snapshots:
   ajv-cli@5.0.0:
     dependencies:
       ajv: 8.20.0
-      fast-json-patch: 2.2.1
+      fast-json-patch: 2.2.2
       glob: 7.2.3
       js-yaml: 3.15.3
       json-schema-migrate: 2.0.0
@@ -573,7 +573,7 @@ snapshots:
 
   fast-deep-equal@3.1.3: {}
 
-  fast-json-patch@2.2.1:
+  fast-json-patch@2.2.2:
     dependencies:
       fast-deep-equal: 2.0.1
 
@@ -616,7 +616,7 @@ snapshots:
     dependencies:
       picomatch: 4.0.7
       string-argv: 0.4.0
-      tinyexec: 1.5.1
+      tinyexec: 1.6.0
     optionalDependencies:
       yaml: 2.9.1
 
@@ -664,7 +664,7 @@ snapshots:
 
   string-argv@0.4.0: {}
 
-  tinyexec@1.5.1: {}
+  tinyexec@1.6.0: {}
 
   tinypool@2.2.0: {}
 
