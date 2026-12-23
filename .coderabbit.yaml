@@ -7,6 +7,9 @@ reviews:
       - "chore(release):"
     ignore_usernames:
       - "renovate[bot]"
+  finishing_touches:
+    autofix:
+      enabled: false
   pre_merge_checks:
     docstrings:
       mode: "off"
